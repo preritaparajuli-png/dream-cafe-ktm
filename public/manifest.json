@@ -1,0 +1,21 @@
+{
+  "name": "Dream Cafe - Express Order",
+  "short_name": "Dream Cafe",
+  "description": "Order freshly brewed drinks directly via WhatsApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#FAF6F0",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "c-1",
+    "name": "Iced Americano",
+    "koreanName": "아메리카노",
+    "category": "Coffee ☕",
+    "price": 220,
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600&auto=format&fit=crop",
+    "description": "Rich espresso shot diluted with crystal clear ice water.",
+    "badge": "Essential"
+  },
+  {
+    "id": "c-2",
+    "name": "Hazelnut Americano",
+    "koreanName": "헤이즐넛 아메리카노",
+    "category": "Coffee ☕",
+    "price": 250,
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop",
+    "description": "Aromatic roasted hazelnut syrup infused iced black coffee.",
+    "badge": "Popular"
+  },
+  {
+    "id": "c-3",
+    "name": "Condensed Milk Latte",
+    "koreanName": "연유라떼",
+    "category": "Coffee ☕",
+    "price": 280,
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&auto=format&fit=crop",
+    "description": "Sweet Korean condensed milk layered with espresso & whole milk.",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "ade-1",
+    "name": "Blue Lemon Ade",
+    "koreanName": "블루레몬에이드",
+    "category": "Korean Ade 🍹",
+    "price": 310,
+    "image": "https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=600&auto=format&fit=crop",
+    "description": "Vibrant blue citrus syrup blended with fizzy soda water.",
+    "badge": "Korean Favorite"
+  },
+  {
+    "id": "ade-2",
+    "name": "Grapefruit Ade",
+    "koreanName": "자몽에이드",
+    "category": "Korean Ade 🍹",
+    "price": 320,
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=600&auto=format&fit=crop",
+    "description": "Sweet and tangy red grapefruit pulp topped with sparkling soda.",
+    "badge": "Top Pick"
+  },
+  {
+    "id": "bt-1",
+    "name": "Taro Brown Sugar Boba",
+    "koreanName": "타로 버블티",
+    "category": "Bubble Tea 🧋",
+    "price": 340,
+    "image": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=600&auto=format&fit=crop",
+    "description": "Creamy sweet taro root milk paired with chewy black pearls.",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "nl-1",
+    "name": "Real Strawberry Milk",
+    "koreanName": "딸기라떼",
+    "category": "Non-Coffee Latte 🥛",
+    "price": 320,
+    "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=600&auto=format&fit=crop",
+    "description": "Chunky house-made fresh strawberry marmalade with milk.",
+    "badge": "Must Try"
+  },
+  {
+    "id": "j-1",
+    "name": "Watermelon Fresh Juice",
+    "koreanName": "수박주스",
+    "category": "Fresh Juice 🍊",
+    "price": 280,
+    "image": "https://images.unsplash.com/photo-1589733955941-5eeaf752f6dd?w=600&auto=format&fit=crop",
+    "description": "100% fresh pressed sweet watermelon ice blend.",
+    "badge": "Fresh"
+  },
+  {
+    "id": "fr-1",
+    "name": "Green Tea Matcha Frappe",
+    "koreanName": "녹차프라페",
+    "category": "Shakes & Frappes 🥤",
+    "price": 360,
+    "image": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=600&auto=format&fit=crop",
+    "description": "Blended matcha green tea ice cream frappe with cream.",
+    "badge": "Deluxe"
+  },
+  {
+    "id": "yg-1",
+    "name": "Strawberry Yogurt Smoothie",
+    "koreanName": "딸기요거트",
+    "category": "Yogurt Smoothie 🍦",
+    "price": 350,
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&auto=format&fit=crop",
+    "description": "Creamy Greek yogurt blended with fresh strawberry coulis.",
+    "badge": "Creamy"
+  }
+]
