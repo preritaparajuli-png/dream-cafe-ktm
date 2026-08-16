@@ -5,17 +5,19 @@ import Link from 'next/link';
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-40 w-full bg-[#FAF6F0]/90 backdrop-blur-md border-b border-[#EAE3D2] px-4 py-3 shrink-0">
-      <div className="flex items-center justify-between">
+    <header className="sticky top-0 z-40 w-full bg-[#FAF6F0]/90 backdrop-blur-md border-b border-[#EAE3D2] px-4 py-3">
+      <div className="max-w-7xl mx-auto flex items-center justify-between">
         
         {/* Logo and Cafe Name */}
-        <Link href="/" className="flex items-center gap-2.5">
-          <div className="relative h-10 w-10 overflow-hidden rounded-full border-2 border-[#C86D51] shadow-sm bg-white">
+        <Link href="/" className="flex items-center gap-3 group">
+          <div className="h-11 w-11 rounded-full overflow-hidden border-2 border-[#C86D51] shadow-md bg-white flex items-center justify-center shrink-0">
             <Image
-              src="/logo.png" // public/logo.png मा आफ्नो लोगो राख्नुहोला
+              src="/logo.png"
               alt="Dream Cafe Logo"
-              fill
-              className="object-cover"
+              width={44}
+              height={44}
+              className="object-cover w-full h-full group-hover:scale-105 transition-transform"
+              priority
             />
           </div>
           <div>

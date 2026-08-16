@@ -81,8 +81,15 @@ export default function HomePage() {
       <nav className="sticky top-0 z-50 border-b border-[#EAE3D5] bg-[#FAF7F2]/95 px-4 md:px-8 py-3.5 backdrop-blur-md transition-all">
         <div className="mx-auto flex max-w-7xl items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#2C221E] text-amber-400 shadow-md">
-              <Coffee className="h-5 w-5" />
+            <div className="relative flex h-11 w-11 items-center justify-center rounded-full overflow-hidden border-2 border-[#C86D51] shadow-md bg-white">
+              <Image 
+                src="/logo.png" 
+                alt="Dream Cafe Logo" 
+                width={44}
+                height={44}
+                className="object-cover w-full h-full"
+                priority
+              />
             </div>
             <div>
               <h1 className="text-base md:text-lg font-black tracking-wider text-[#2C221E] uppercase leading-none">
@@ -188,7 +195,7 @@ export default function HomePage() {
       </section>
 
       {/* Filter + Search & Price Sorting Bar */}
-      <nav className="sticky top-[61px] z-30 border-y border-[#EAE3D5] bg-[#FAF7F2]/95 backdrop-blur-md py-3 px-4 md:px-8 mt-8">
+      <nav className="sticky top-[65px] z-30 border-y border-[#EAE3D5] bg-[#FAF7F2]/95 backdrop-blur-md py-3 px-4 md:px-8 mt-8">
         <div className="mx-auto max-w-7xl space-y-3">
           
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 max-w-2xl mx-auto">
@@ -240,7 +247,7 @@ export default function HomePage() {
         </div>
       </nav>
 
-      {/* Main Menu Grid (Improved Aspect Ratio & Spacing) */}
+      {/* Main Menu Grid */}
       <section className="mx-auto max-w-7xl px-4 md:px-8 mt-6">
         {filteredMenu.length === 0 ? (
           <div className="text-center py-16 space-y-3">
@@ -264,7 +271,6 @@ export default function HomePage() {
                 className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-[#EAE3D5] bg-white p-3 shadow-sm hover:shadow-md transition-all duration-300"
               >
                 <div>
-                  {/* Aspect-square inside card keeps images crisp without overflowing */}
                   <div className="relative aspect-square w-full overflow-hidden rounded-xl bg-[#FAF7F2]">
                     <Image
                       src={item.image}
@@ -319,8 +325,8 @@ export default function HomePage() {
           
           <div className="space-y-3">
             <div className="flex items-center gap-2.5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-amber-500 text-neutral-900 shadow-lg">
-                <Coffee className="h-4 w-4" />
+              <div className="relative flex h-9 w-9 items-center justify-center rounded-full overflow-hidden border border-amber-500/40 bg-white shadow-lg">
+                <Image src="/logo.png" alt="Dream Cafe Logo" width={36} height={36} className="object-cover w-full h-full" />
               </div>
               <div>
                 <h4 className="font-black text-base text-white uppercase tracking-wider">DREAM CAFE</h4>
@@ -406,13 +412,15 @@ export default function HomePage() {
             Crafted for Coffee & Beverage Lovers ☕
           </p>
         </div>
-        <a 
-  href="/admin/pos" 
-  target="_blank" 
-  className="text-[10px] text-neutral-400 hover:text-amber-600 transition tracking-wider uppercase font-semibold"
->
-  🔒 Staff POS
-</a>
+        <div className="mt-4 text-center">
+          <a 
+            href="/admin/pos" 
+            target="_blank" 
+            className="text-[10px] text-neutral-400 hover:text-amber-600 transition tracking-wider uppercase font-semibold"
+          >
+            🔒 Staff POS
+          </a>
+        </div>
       </footer>
 
       {/* Floating Action Buttons */}
